@@ -1,0 +1,335 @@
+local Translations = {
+    ["NOL | Forsaken"] = "NOL | 被遗忘者",
+    ["Announcement"] = "公告",
+    ["Main"] = "主菜单",
+    ["ESP"] = "透视",
+    ["Block"] = "格挡",
+    ["Physical"] = "体力",
+    ["Generator"] = "发电机",
+    ["Aimbot"] = "自瞄",
+    ["Notice"] = "提示",
+    ["Kill Aura"] = "击杀光环",
+    ["Pizza"] = "披萨",
+    ["Action"] = "动作",
+    ["Vulnerability"] = "弱点",
+    ["UI Debuging"] = "界面调试",
+    ["Auto RagingPaceRange[Slasher]"] = "自动狂暴步伐范围[猛砍者]",
+    ["distance"] = "距离",
+    ["Auto RagingPace"] = "自动狂暴步伐",
+    ["Auto Use 404error[John doe]"] = "自动使用404错误[约翰·多伊]",
+    ["Auto 404 ERROR[John doe]"] = "自动404错误[约翰·多伊]",
+    ["brightness"] = "亮度",
+    ["numerical"] = "数值",
+    ["unshaded"] = "无阴影",
+    ["No fog"] = "无雾",
+    ["enabled"] = "启用",
+    ["Line ESP"] = "线条透视",
+    ["Line position"] = "线条位置",
+    ["top"] = "顶部",
+    ["Survivors Line ESP"] = "幸存者线条透视",
+    ["Killer Line ESP"] = "杀手线条透视",
+    ["2D Box"] = "2D方框",
+    ["Survivors Box"] = "幸存者方框",
+    ["Killer box"] = "杀手方框",
+    ["Highlight ESP"] = "高亮透视",
+    ["Enabled Highlight ESP"] = "启用高亮透视",
+    ["ESP Survivors"] = "幸存者透视",
+    ["ESP killer"] = "杀手透视",
+    ["fill transparency"] = "填充透明度",
+    ["contour transparency"] = "轮廓透明度",
+    ["Blood volume bar ESP"] = "血条透视",
+    ["Enable blood bar ESP"] = "启用血条透视",
+    ["ESP Survivors blood bar"] = "幸存者血条透视",
+    ["ESP Killer Blood Bar"] = "杀手血条透视",
+    ["blood volume [text]"] = "血量[文字]",
+    ["Survivor blood volume"] = "幸存者血量",
+    ["Killer blood"] = "杀手血量",
+    ["Name ESP"] = "名称透视",
+    ["Enable name ESP"] = "启用名称透视",
+    ["ESP Survivors name"] = "幸存者名称透视",
+    ["ESP killer name"] = "杀手名称透视",
+    ["ESP distance"] = "距离透视",
+    ["Generator ESP"] = "发电机透视",
+    ["ESP Generator"] = "发电机透视",
+    ["ESP Fake Generator"] = "假发电机透视",
+    ["ESP Noli Tp Generator"] = "Noli传送发电机透视",
+    ["Items ESP"] = "物品透视",
+    ["Killer robot ESP"] = "杀手机器人透视",
+    ["Fake 007n7 ESP"] = "假007n7透视",
+    ["Taph Tripwire ESP"] = "陷阱绊线透视",
+    ["Shadow Trap Detector"] = "暗影陷阱探测器",
+    ["Underground space bomb ESP"] = "地下空间炸弹透视",
+    ["Medkit ESP"] = "医疗包透视",
+    ["Cola ESP"] = "可乐透视",
+    ["Auto Block[Guest 1337]"] = "自动格挡[游客1337]",
+    ["Auto Block"] = "自动格挡",
+    ["Angle"] = "角度",
+    ["Visualization"] = "可视化",
+    ["Auto Punch"] = "自动拳击",
+    ["Prediction Block"] = "预测格挡",
+    ["Enabled"] = "启用",
+    ["base value"] = "基础值",
+    ["predictors"] = "预测器",
+    ["maximum distance"] = "最大距离",
+    ["speed threshold"] = "速度阈值",
+    ["Killer attack speed detection"] = "杀手攻击速度检测",
+    ["Ping compensation"] = " ping补偿",
+    ["Infinite physical strength"] = "无限体力",
+    ["Enable physical strength adjust"] = "启用体力调整",
+    ["Activate physical recovery speed"] = "激活体力恢复速度",
+    ["Activate physical expenditure"] = "激活体力消耗",
+    ["Enable running speed adjust"] = "启用跑步速度调整",
+    ["debugging"] = "调试",
+    ["Infinite physical recovery speed"] = "无限体力恢复速度",
+    ["Physical strength"] = "体力值",
+    ["stamina recovery rate"] = "耐力恢复率",
+    ["physical exertion"] = "体力消耗",
+    ["running speed"] = "跑步速度",
+    ["Auto Generator"] = "自动发电机",
+    ["Fix Speed (s)"] = "修复速度(秒)",
+    ["Auto Fix"] = "自动修复",
+    ["Interactive repair"] = "交互修复",
+    ["Tp fix Generator[Danger]"] = "传送修复发电机[危险]",
+    ["TP to Generator"] = "传送到发电机",
+    ["Auto Generator Farm"] = "自动发电机刷取",
+    ["switching server"] = "切换服务器",
+    ["Switching server"] = "切换服务器",
+    ["Auto Backstab[TwoTime]"] = "自动背刺[两次]",
+    ["Auto Backstab[Two Time]"] = "自动背刺[两次]",
+    ["Mode"] = "模式",
+    ["Behind"] = "背后",
+    ["pre-emptive Aimbot[Chance]"] = "先发制人自瞄[机会]",
+    ["Aimbot[Chance]"] = "自瞄[机会]",
+    ["prediction coefficient"] = "预测系数",
+    ["Survivors Aimbot[smooth]"] = "幸存者自瞄[平滑]",
+    ["Two Time Aimbot distance"] = "两次自瞄距离",
+    ["Sedlitsky Aimbot distance"] = "Sedlitsky自瞄距离",
+    ["Two Time Aimbot"] = "两次自瞄",
+    ["Sheddy Aim"] = "Sheddy自瞄",
+    ["Aimbot(silence)"] = "自瞄(静默)",
+    ["Shedy Aimbot distance"] = "Shedy自瞄距离",
+    ["Guest Aimbot Distance"] = "游客自瞄距离",
+    ["Chance Smoothness"] = "机会平滑度",
+    ["Shedy Smoothness"] = "Shedy平滑度",
+    ["Guest Smoothness"] = "游客平滑度",
+    ["Guest Aimbot"] = "游客自瞄",
+    ["1x4 remote Aimbot"] = "1x4远程自瞄",
+    ["Aim Distance"] = "瞄准距离",
+    ["prediction factor"] = "预测因子",
+    ["Killers Aimbot[smooth]"] = "杀手自瞄[平滑]",
+    ["John doe Aimbot distance"] = "约翰·多伊自瞄距离",
+    ["John doe Aimbot"] = "约翰·多伊自瞄",
+    ["Noli Aimbot"] = "Noli自瞄",
+    ["Max Aim Distance"] = "最大瞄准距离",
+    ["Aim Lock Time (s)"] = "瞄准锁定时间(秒)",
+    ["Noil star bomb Aim"] = "Noil星弹瞄准",
+    ["Noil VoidRush Aim"] = "Noil虚空冲刺瞄准",
+    ["Killer approach reminder"] = "杀手接近提醒",
+    ["Enable"] = "启用",
+    ["warning distance(m)"] = "警告距离(米)",
+    ["text size"] = "文字大小",
+    ["blink rate"] = "闪烁频率",
+    ["Text Color"] = "文字颜色",
+    ["red"] = "红色",
+    ["Other"] = "其他",
+    ["SubspaceTripmine"] = " subspaceTripmine",
+    ["Bot generated"] = "机器人生成",
+    ["Noli ability monitoring"] = "Noli能力监控",
+    ["Noli transfer Snoop"] = "Noli传送窥探",
+    ["Noli Transfer cancel monitor"] = "Noli传送取消监控",
+    ["Noli Select Generator Lister"] = "Noli选择发电机列表",
+    ["Noli sprint monitoring"] = "Noli冲刺监控",
+    ["Show Hitbox"] = "显示碰撞箱",
+    ["Hitbox tracking"] = "碰撞箱追踪",
+    ["Tracking distance"] = "追踪距离",
+    ["No TrackingNpc"] = "不追踪NPC",
+    ["Not tracking survivors"] = "不追踪幸存者",
+    ["Hitbox Tracking"] = "碰撞箱追踪",
+    ["NOL Team _ Apex Script"] = "NOL团队 _ Apex脚本",
+    ["Toggle"] = "切换",
+    ["Lock"] = "锁定",
+    ["回合开始于:"] = "回合开始于:",
+    ["回合结束于:"] = "回合结束于:",
+    ["设置发电机"] = "设置发电机",
+    ["完成每个发电机上的谜题解决，启动它们。"] = "完成每个发电机上的谜题解决，启动它们。",
+    ["玩家"] = "玩家",
+    ["钱"] = "钱",
+    ["恶意"] = "恶意",
+    ["好友(+0% 经验值)"] = "好友(+0% 经验值)",
+    ["充电"] = "充电",
+    ["冲刺"] = "冲刺",
+    ["Auto eat pizza"] = "自动吃披萨",
+    ["Auto eat pizza(Tracking)"] = "自动吃披萨(追踪)",
+    ["Auto eat pizza(TP)"] = "自动吃披萨(传送)",
+    ["life threshold"] = "生命阈值",
+    ["TP Pizza to feet"] = "传送披萨到脚下",
+    ["Noli Anti"] = "Noli 反制",
+    ["Anti Noli"] = "反制 Noli",
+    ["Noli VoidRush[Ignore obstac"] = "Noli 虚空冲刺[忽略障碍",
+    ["Noli VoidRush[Lock perspecti"] = "Noli 虚空冲刺[锁定视角",
+    ["Guest 1337 Anti"] = "游客1337 反制",
+    ["Anti Slow"] = "反减速",
+    ["Anti Block Slow"] = "反格挡减速",
+    ["Anti Punch Slow"] = "反拳击减速",
+    ["Anti reverse sprint"] = "反反向冲刺",
+    ["1x4 Anti"] = "1x4 反制",
+    ["Anti interval(s)"] = "反制间隔(秒)",
+    ["Anti pop-up window"] = "反弹窗",
+    ["Anti Unstable Eye Can't wall"] = "反不稳定视野穿墙",
+    ["Anti blindness"] = "反致盲",
+    ["Sedletsk Anti"] = "Sedletsk 反制",
+    ["Anti Slash Slow"] = "反挥砍减速",
+    ["NOOB Anti"] = "新手反制",
+    ["Anti Slow stone"] = "反减速石",
+    ["Debug"] = "调试",
+    ["shortcut menu"] = "快捷菜单",
+    ["custom cursors"] = "自定义光标",
+    ["informer location"] = "提示器位置",
+    ["Right"] = "右侧",
+    ["UI Size"] = "界面大小",
+    ["Menu bind"] = "菜单绑定",
+    ["RightShift"] = "右Shift",
+    ["Destroy UI"] = "销毁界面",
+    ["Themes"] = "主题",
+    ["Background color"] = "背景颜色",
+    ["Main color"] = "主颜色",
+    ["Accent color"] = "强调色",
+    ["Outline color"] = "轮廓颜色",
+    ["Font color"] = "字体颜色",
+    ["Font Face"] = "字体",
+    ["Code"] = "代码体",
+    ["Theme list"] = "主题列表",
+    ["Default"] = "默认",
+    ["Set as default"] = "设为默认",
+    ["Custom theme name"] = "自定义主题名称",
+    ["Create theme"] = "创建主题",
+    ["Custom themes"] = "自定义主题",
+    ["Load theme"] = "加载主题",
+    ["Overwrite theme"] = "覆盖主题",
+    ["Delete theme"] = "删除主题",
+    ["Refresh list"] = "刷新列表",
+    ["Reset default"] = "重置默认",
+    ["Configuration"] = "配置",
+    ["Config name"] = "配置名称",
+    ["Create config"] = "创建配置",
+    ["Config list"] = "配置列表",
+    ["Load config"] = "加载配置",
+    ["Overwrite config"] = "覆盖配置",
+    ["Delete config"] = "删除配置",
+    ["Set as autoload"] = "设为自动加载",
+    ["Reset autoload"] = "重置自动加载",
+    ["Current autoload config: none"] = "当前自动加载配置: 无"
+}
+
+local function translateText(text)
+    if not text or type(text) ~= "string" then return text end
+    
+    if Translations[text] then
+        return Translations[text]
+    end
+    
+    for en, cn in pairs(Translations) do
+        if text:find(en) then
+            return text:gsub(en, cn)
+        end
+    end
+    
+    return text
+end
+
+local function setupTranslationEngine()
+    local success, err = pcall(function()
+        local oldIndex = getrawmetatable(game).__newindex
+        setreadonly(getrawmetatable(game), false)
+        
+        getrawmetatable(game).__newindex = newcclosure(function(t, k, v)
+            if (t:IsA("TextLabel") or t:IsA("TextButton") or t:IsA("TextBox")) and k == "Text" then
+                v = translateText(tostring(v))
+            end
+            return oldIndex(t, k, v)
+        end)
+        
+        setreadonly(getrawmetatable(game), true)
+    end)
+    
+    if not success then
+        warn("元表劫持失败:", err)
+       
+        local translated = {}
+        local function scanAndTranslate()
+            for _, gui in ipairs(game:GetService("CoreGui"):GetDescendants()) do
+                if (gui:IsA("TextLabel") or gui:IsA("TextButton") or gui:IsA("TextBox")) and not translated[gui] then
+                    pcall(function()
+                        local text = gui.Text
+                        if text and text ~= "" then
+                            local translatedText = translateText(text)
+                            if translatedText ~= text then
+                                gui.Text = translatedText
+                                translated[gui] = true
+                            end
+                        end
+                    end)
+                end
+            end
+            
+            local player = game:GetService("Players").LocalPlayer
+            if player and player:FindFirstChild("PlayerGui") then
+                for _, gui in ipairs(player.PlayerGui:GetDescendants()) do
+                    if (gui:IsA("TextLabel") or gui:IsA("TextButton") or gui:IsA("TextBox")) and not translated[gui] then
+                        pcall(function()
+                            local text = gui.Text
+                            if text and text ~= "" then
+                                local translatedText = translateText(text)
+                                if translatedText ~= text then
+                                    gui.Text = translatedText
+                                    translated[gui] = true
+                                end
+                            end
+                        end)
+                    end
+                end
+            end
+        end
+        
+        local function setupDescendantListener(parent)
+            parent.DescendantAdded:Connect(function(descendant)
+                if descendant:IsA("TextLabel") or descendant:IsA("TextButton") or descendant:IsA("TextBox") then
+                    task.wait(0.1)
+                    pcall(function()
+                        local text = descendant.Text
+                        if text and text ~= "" then
+                            local translatedText = translateText(text)
+                            if translatedText ~= text then
+                                descendant.Text = translatedText
+                            end
+                        end
+                    end)
+                end
+            end)
+        end
+        
+        pcall(setupDescendantListener, game:GetService("CoreGui"))
+        local player = game:GetService("Players").LocalPlayer
+        if player and player:FindFirstChild("PlayerGui") then
+            pcall(setupDescendantListener, player.PlayerGui)
+        end
+        
+        while true do
+            scanAndTranslate()
+            task.wait(3)
+        end
+    end
+end
+
+task.wait(2)
+
+setupTranslationEngine()
+
+local success, err = pcall(function()
+    getfenv().ADittoKey = "NOL_FRERKEY_THISISFOR" -- 设置密钥
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Syndromehsh/NOL/refs/heads/main/Nolsaken"))() -- 加载外部脚本
+end)
+
+if not success then
+    warn("加载失败:", err)
+end
